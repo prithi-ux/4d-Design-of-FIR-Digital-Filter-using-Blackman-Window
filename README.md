@@ -7,10 +7,16 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
+<img width="416" height="446" alt="image" src="https://github.com/user-attachments/assets/eb3d7c70-bf2b-4392-8510-486d8983fb40" />
+<img width="330" height="341" alt="image" src="https://github.com/user-attachments/assets/8dc36145-06a1-4ff0-adfe-d01f57e0c93b" />
+
+# CALCULATION: 
+<img width="351" height="550" alt="image" src="https://github.com/user-attachments/assets/f32765eb-ddb1-4ef6-a82f-b14d7abc4735" />
+<img width="356" height="425" alt="image" src="https://github.com/user-attachments/assets/1630ea22-7816-4ecb-9722-f93b021d1fbc" />
 
 
-# OUTPUT: 
-
+# OUTPUT:
+<img width="326" height="227" alt="image" src="https://github.com/user-attachments/assets/35db5f70-fc3c-435c-9198-28b5490c0706" />
 
 # RESULT: 
 
